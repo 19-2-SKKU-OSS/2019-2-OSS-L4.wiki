@@ -1,3 +1,7 @@
 ---
 2019-2-OSS-L4
+
+Original Project
+Korean News Crawler (https://github.com/lumyjuwon/KoreaNewsCrawler)
+: 대량의 뉴스 데이터를 수집하기 위해 만들어진 뉴스 크롤러입니다.
 ---
