@@ -16,3 +16,8 @@
 ###     https://news.naver.com/main/officeList.nhn
 ### - 다음 언론사
 ###     https://media.daum.net/cp/
+
+### 추가기능
+### - 해외축구 EPL 순위 출력기능
+### - EPL팀 이름 입력 시 순위 출력기능
+### - 해외야구 팀 순위 출력기능
