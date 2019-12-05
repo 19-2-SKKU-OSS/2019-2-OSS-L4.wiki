@@ -16,8 +16,8 @@
 * Sport 폴더의 대부분으 .py파일들은 webdriver의 위치를 수정해야 실행됩니다.
 * 각자 chromedriver가 있는 directory를 입력해주세요.
 <pre><code> $ driver = webdriver.Chrome('C:\ChromeDriver\chromedriver.exe')
- #윈도우의 경우 예시
+ # 윈도우의 경우 예시
  $ driver = webdriver.Chrome('usr\home\ChromeDriver\chromedriver') 
- #리눅스의 경우 예시
+ # 리눅스의 경우 예시
 </code></pre>
   
