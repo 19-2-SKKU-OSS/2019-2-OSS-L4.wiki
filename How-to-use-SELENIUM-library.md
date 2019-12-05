@@ -18,6 +18,6 @@
 <pre><code> $ driver = webdriver.Chrome('C:\ChromeDriver\chromedriver.exe')
  #윈도우의 경우 예시
  $ driver = webdriver.Chrome('usr\home\ChromeDriver\chromedriver') 
-#리눅스의 경우 예시
+ #리눅스의 경우 예시
 </code></pre>
   
