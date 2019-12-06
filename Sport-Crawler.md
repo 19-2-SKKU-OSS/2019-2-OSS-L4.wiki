@@ -66,4 +66,19 @@
   
 * 코드는 <a href="https://github.com/19-2-SKKU-OSS/2019-2-OSS-L4/blob/master/sports/baseballRankingAll.py">이 링크</a>를 참조하세요. 
   
+
+## Football Player Ranking Crawler (담당 : 김승태)  
+* 네이버 기록/순위, 해외축구 사이트(https://sports.news.naver.com/wfootball/record/index.nhn?category=epl&league=100&tab=player) 를 기반으로 만들어진 크롤러입니다. 
+* 크롤링 가능한 리그는 총 5개 입니다. 
+> epl, 라리가, 분데스리가, 세리에A, 리그1
+* 크롤링 가능한 기록은 득점, 도움, 공격포인트, 슈팅 등등 사이트에 있는 12개 부문입니다.
+
+* 사용한 프레임워크 & 라이브러리 : **Selenium**
+* 사용법은 **매우** 간단합니다.. 
+  
+<pre><code> $ python footballPlayerRanking.py
+ $ 시즌 입력 : 2018
+ $ 리그 입력(epl, 분데스리가, 세리에A, 리그1, 라리가) : epl
+ $ 부문 입력(득점, 도움, 공격포인트 etc) : 득점
+</code></pre>
   
