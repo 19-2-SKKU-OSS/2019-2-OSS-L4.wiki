@@ -25,7 +25,7 @@
 * 사용한 프레임워크 & 라이브러리 : **Selenium** , **BeautifulSoup**
 * 사용법은 **매우** 간단합니다.. 똑같습니다..
   
-<pre><code> $ python footballRanking.py
+<pre><code> $ python basketballRanking.py
  $ 시즌 입력 : 2018
  $ 리그 입력 : 동부
 </code></pre>
